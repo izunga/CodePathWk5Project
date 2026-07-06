@@ -1,0 +1,174 @@
+main {
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 48px 0;
+}
+
+.header {
+  margin-bottom: 28px;
+}
+
+.header p {
+  color: #15803d;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.header h1 {
+  color: #132016;
+  font-size: clamp(32px, 5vw, 56px);
+  line-height: 1;
+  margin: 0 0 14px;
+}
+
+.header span {
+  color: #5f6f63;
+  font-size: 18px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.stats article {
+  background: #ffffff;
+  border: 1px solid #dce8dd;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.stats p {
+  color: #647067;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.stats h2 {
+  color: #132016;
+  font-size: 30px;
+  line-height: 1;
+  margin: 0;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: 1fr 230px;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+input,
+select {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #cfdccf;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #132016;
+  font: inherit;
+  padding: 12px 14px;
+}
+
+input:focus,
+select:focus {
+  outline: 3px solid rgba(34, 197, 94, 0.2);
+  border-color: #15803d;
+}
+
+.list {
+  background: #ffffff;
+  border: 1px solid #dce8dd;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.listHead,
+.club {
+  display: grid;
+  grid-template-columns: 2fr 0.7fr 1.3fr 0.8fr 90px;
+  gap: 16px;
+  align-items: center;
+  text-align: left;
+}
+
+.listHead {
+  background: #edf8ef;
+  color: #47614c;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  padding: 14px 18px;
+  text-transform: uppercase;
+}
+
+.club {
+  border-top: 1px solid #edf2ee;
+  padding: 16px 18px;
+}
+
+.clubName {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.clubName img {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+}
+
+.club h3 {
+  color: #132016;
+  font-size: 17px;
+  margin: 0 0 5px;
+}
+
+.club p {
+  color: #5f6f63;
+  margin: 0;
+}
+
+.clubName p {
+  font-size: 14px;
+}
+
+.club a {
+  color: #15803d;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.club a:hover {
+  text-decoration: underline;
+}
+
+.message {
+  color: #5f6f63;
+  padding: 28px 18px;
+  text-align: center;
+}
+
+@media (max-width: 860px) {
+  main {
+    width: min(100% - 24px, 1180px);
+    padding: 28px 0;
+  }
+
+  .stats,
+  .controls {
+    grid-template-columns: 1fr;
+  }
+
+  .listHead {
+    display: none;
+  }
+
+  .club {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
